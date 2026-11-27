@@ -2,7 +2,7 @@
 
 A cinematic dark editorial single-page portfolio showcasing data analytics, visualization, and interactive web projects.
 
-- **Live site**: https://YOUR-SITE-URL/
+- **Live site**: https://bharathi-portfolio-rouge.vercel.app/
 
 Built during the placement training program at [TAP Academy](https://thetapacademy.com/) (full-stack development, AI and augmented reality training).
 
